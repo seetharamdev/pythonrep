@@ -4,7 +4,7 @@ from flask_cors import CORS
 app = Flask(__name__)
 
 CORS(app, origins=[
-    "https://yourwebsite.infinityfreeapp.com"
+    "https://thennadu.lovestoblog.com"
 ])
 
 @app.route("/")
